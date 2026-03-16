@@ -1,0 +1,14 @@
+2025-12-23 20:20 조성빈
+npm install axios
+npm install react-router-dom
+npm install sweetalert2
+npm install recoil
+npm install recoil-persist
+npm install @mui/material @emotion/react @emotion/styled
+npm install @mui/icons-material @mui/material @emotion/styled
+npm install react-quill
+npm install quill-image-resize-module-react
+npm install quill
+npm install react-daum-postcode
+npm install react-modal
+npm install react-modal @types/react-modal
